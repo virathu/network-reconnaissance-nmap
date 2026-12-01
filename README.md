@@ -40,6 +40,12 @@ Scan results and observations will be documented after completing the practical 
 - Understanding of ports and services.
 - Hands-on experience with Kali Linux.
 
+ Nmap Scan Screenshot
+
+Below is a screenshot of my Nmap scan performed using Kali Linux.
+
+![Nmap Scan](nmap-scan.png)
+
 Author
 Virat
 
