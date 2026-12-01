@@ -1,0 +1,8 @@
+NETWORK RECONNAISSANCE PROJECT
+Tool: Nmap
+Operating System: Kali Linux
+
+Purpose:
+This file will contain the results of my Nmap scans.
+
+Scan results will be added after completing the practical exercises.
