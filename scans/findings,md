@@ -1,0 +1,41 @@
+ Nmap Scan Findings
+
+1. Project Overview
+This project involved scanning a test target using Nmap on Kali Linux to understand open ports and network services.
+
+2. Target Information
+- Target: scanme.nmap.org
+- Tool: Nmap
+- Operating System: Kali Linux
+
+3. Scan Findings
+
+The scan identified the following ports:
+
+ Port  State  Service 
+
+ 21  Closed  FTP 
+ 22  Open  TCP Wrapped 
+ 80  Open  TCP Wrapped 
+ 1720  Closed  H323 
+ 1723  Closed  PPTP 
+
+ 4. Observations
+
+- The target host was online.
+- Ports 22 and 80 were reported as open.
+- Ports 21, 1720 and 1723 were reported as closed.
+- Several other ports were filtered.
+
+ 5. What I Learned
+
+- How to perform network scanning using Nmap.
+- How to identify open and closed ports.
+- How to understand basic service detection results.
+- How to document scan findings.
+
+ 6. Conclusion
+
+This beginner project helped me understand the basics of network scanning and port discovery using Nmap.
+
+The scan was performed on Nmap's publicly provided testing target.
